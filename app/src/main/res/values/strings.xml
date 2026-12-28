@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">SiteReport</string>
+    <string name="app_tagline">Field Inspections, Elevated.</string>
+
+    <!-- Navigation -->
+    <string name="nav_projects">Projects</string>
+    <string name="nav_branding">Company</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add_project">Create new project</string>
+    <string name="cd_company_logo">Company logo</string>
+    <string name="cd_site_photo">Site observation photo</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_edit">Edit item</string>
+    <string name="cd_share_pdf">Share PDF report</string>
+    <string name="cd_record_voice">Record voice observation</string>
+    <string name="cd_backup_storage">Backup and Google Drive</string>
+
+    <!-- Projects -->
+    <string name="projects_title">Projects &amp; Visits</string>
+    <string name="projects_new_project">New Project</string>
+    <string name="projects_new_visit">New Visit</string>
+    <string name="projects_empty_title">Organize visits by project</string>
+    <string name="projects_empty_subtitle">Create a project once with its shared client details, intervenants, and company profile (Global or Project-specific), then log sorted site visits inside it.</string>
+    <string name="project_field_name">Project Name *</string>
+    <string name="project_field_code">Project Code (optional)</string>
+    <string name="project_field_client">Client Name *</string>
+    <string name="project_field_address">Site Address</string>
+    <string name="project_field_date">Visit Date *</string>
+    <string name="project_field_inspector">Inspector Name</string>
+    <string name="project_field_weather">Weather Conditions</string>
+
+    <!-- Observations & Voice & AI -->
+    <string name="obs_new_title">New Observation</string>
+    <string name="obs_edit_title">Edit Observation</string>
+    <string name="obs_take_photo">Take Photo</string>
+    <string name="obs_choose_photo">Choose Photo</string>
+    <string name="obs_voice_start">Tap to Speak Note</string>
+    <string name="obs_voice_stop">Stop Listening</string>
+    <string name="voice_screen_title">Voice Field Notes</string>
+    <string name="ai_studio_title">AI Reformulation Studio</string>
+    <string name="obs_ai_reformulate">Reformulate with AI</string>
+    <string name="obs_ai_generating">Refining observation…</string>
+    <string name="obs_save">Save Observation</string>
+
+    <!-- Report & PDF / Word -->
+    <string name="obs_review_list_title">Review Observations</string>
+    <string name="report_preview_title">Report Preview</string>
+    <string name="report_export_share">Share PDF</string>
+    <string name="report_open_pdf">Open PDF</string>
+    <string name="report_export_word">Share Word</string>
+    <string name="report_open_word">Open Word</string>
+    <string name="report_save_drive">Save to Drive / Device</string>
+    <string name="report_generate_summary">Generate AI Summary</string>
+
+    <!-- Company Branding & Storage -->
+    <string name="branding_title">Company &amp; Storage</string>
+    <string name="branding_upload_logo">Upload Logo</string>
+    <string name="branding_change_logo">Change Logo</string>
+    <string name="branding_remove_logo">Remove</string>
+    <string name="branding_save">Save Company Profile</string>
+    <string name="storage_card_title">Device Storage &amp; Google Drive</string>
+    <string name="storage_local_badge">On-Device • No Account Required</string>
+    <string name="storage_save_backup">Save Backup to Drive / Device</string>
+    <string name="storage_share_backup">Share / Export ZIP</string>
+    <string name="storage_upload_drive">Send Backup to Google Drive</string>
+    <string name="storage_restore_backup">Restore</string>
+
+    <!-- Report Language -->
+    <string name="report_language_title">Report Language (PDF &amp; Word)</string>
+    <string name="report_language_desc">Applies consistently to all headers, status badges, dates, zones, tables, and executive summaries.</string>
+
+    <!-- PDF Plans & Pinning -->
+    <string name="plan_screen_title">Plan PDF &amp; Repères</string>
+    <string name="plan_pick_location_title">Positionner sur le plan PDF</string>
+    <string name="plan_inject_pdf_cta">Injecter un plan PDF</string>
+    <string name="plan_empty_title">Aucun plan PDF injecté</string>
+    <string name="plan_empty_subtitle">Importez un ou plusieurs plans d’architecture au format PDF pour positionner vos remarques numérotées et les relier automatiquement aux commentaires du rapport.</string>
+    <string name="plan_button_label">Plan PDF</string>
+
+    <!-- Zero-Key On-Device AI & Optional Custom Gemini API Key (BYOK) -->
+    <string name="ai_account_card_title">AI Assistant (On-Device &amp; Custom Key)</string>
+    <string name="ai_account_status_connected">Custom Key Active</string>
+    <string name="ai_account_status_nano_ready">Gemini Nano Free</string>
+    <string name="ai_account_status_optional">Optional • Offline Ready</string>
+    <string name="ai_account_own_quota_badge">Zero-Key Offline Base • Free On-Device AI • Optional BYOK</string>
+    <string name="ai_account_own_quota_desc">Executive summaries and voice dictation work 100% offline with zero API key. Supported phones automatically upgrade to free on-device Gemini Nano. Older phones can optionally add a Custom Gemini API Key saved only on this device.</string>
+    <string name="ai_account_get_gemini_key">Get Free Gemini Key (aistudio.google.com/apikey)</string>
+    <string name="ai_account_test">Test Key</string>
+    <string name="ai_account_save">Save Key</string>
+    <string name="ai_account_remove_key">Clear Key</string>
+    <string name="ai_account_configure_cta">Configure Custom Key</string>
+</resources>
